@@ -2,6 +2,8 @@
 
 Authors: Yejun Zhang, [Shuzhe Wang](https://ffrivera0.github.io/), [Juho Kannala](https://users.aalto.fi/~kannalj1/)
 
+**[Update · 2026-11-03]** Our recent work: **GeoMix (ECCV 2026)**. [[Paper](https://arxiv.org/abs/2607.02486)] [[Code](https://github.com/YejunZhang/Geomix)]
+
 ## Environment Setup
 
 ```
